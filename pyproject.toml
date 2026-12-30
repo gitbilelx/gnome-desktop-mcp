@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gnome-desktop-mcp"
+version = "2.1.0"
+description = "Local MCP server for viewing and controlling a GNOME Wayland desktop with user consent"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+# PyGObject, Pillow and GStreamer come from the operating system's packages; see README.md.
+dependencies = []
+keywords = ["mcp", "gnome", "wayland", "pipewire", "desktop", "accessibility"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Environment :: X11 Applications :: Gnome",
+]
+
+[project.scripts]
+gnome-desktop-mcp = "gnome_desktop_mcp:main"
+
+[tool.setuptools]
+py-modules = ["gnome_desktop_mcp"]
