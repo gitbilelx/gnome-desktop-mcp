@@ -1,0 +1,4 @@
+{
+    'gi.repository.Gst': ['pyi_rth_gstreamer_system.py'],
+    'gst': ['pyi_rth_gstreamer_system.py'],
+}
