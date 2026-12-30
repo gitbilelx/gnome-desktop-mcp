@@ -6,18 +6,6 @@ A local [MCP](https://modelcontextprotocol.io/) server that lets AI agents see a
 - Find and click app buttons and fields through accessibility (AT-SPI2).
 - Read and write the clipboard, or run several actions in one call.
 
-## Quick install (no Python needed)
-
-1. Download `gnome-desktop-mcp-x86_64` from the [latest release](https://github.com/gitbilelx/gnome-desktop-mcp/releases/latest).
-2. Make it executable: `chmod +x gnome-desktop-mcp-x86_64`
-3. Point your MCP client at it:
-
-```json
-{"mcpServers": {"gnome-desktop": {"command": "/path/to/gnome-desktop-mcp-x86_64", "args": []}}}
-```
-
-The binary bundles Python and its Python packages, but still uses the GStreamer and PipeWire libraries that GNOME desktops already ship (plus `xdg-desktop-portal-gnome`). The clipboard tools also need `wl-clipboard` (`wl-copy` / `wl-paste`). Built for x86_64 on Ubuntu 22.04, so it runs on most current GNOME distros.
-
 ## How it stays safe
 
 - **You approve each session.** Screen capture and input start only after you approve GNOME's share dialog. GNOME shows an indicator while sharing; stop anytime from there or with `stop_session`.
